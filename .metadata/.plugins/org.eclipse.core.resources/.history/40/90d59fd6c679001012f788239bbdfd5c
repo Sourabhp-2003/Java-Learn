@@ -1,0 +1,7 @@
+package Array_linera_int_Array;
+
+public class intArray {
+public static void main(String[] args) {
+	int [] arr = new int[];
+}
+}

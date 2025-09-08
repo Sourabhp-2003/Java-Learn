@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.Encapsulation.encapsulation&apos; to &apos;Book&apos;&#x0D;&#x0A;- Original project: &apos;com.Encapsulation&apos;&#x0D;&#x0A;- Original element: &apos;com.Encapsulation.encapsulation&apos;&#x0D;&#x0A;- Renamed element: &apos;com.Encapsulation.Book&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;encapsulation&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.Encapsulation{encapsulation.java[encapsulation" matchStrategy="1" name="Book" qualified="false" references="true" similarDeclarations="false" stamp="1753995602483" textual="false" version="1.0"/>
+</session>

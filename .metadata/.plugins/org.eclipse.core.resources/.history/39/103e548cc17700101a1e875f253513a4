@@ -1,0 +1,10 @@
+package LE;
+
+public class demoApp {
+public static void main(String[] args) {
+	Demo d = (int x , int y) -> {
+		System.out.println("Addition of a and B is"+(x+y));
+	};
+	d.add(10, 20);
+}
+}
